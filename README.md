@@ -15,15 +15,4 @@ Detail-oriented and analytical aspiring Cybersecurity Professional transitioning
 
 > **Portfolio Objective:** A centralized engineering log tracking my practical application of security frameworks, network defense tactics, and automation scripts across my training (Google Certificate, CompTIA Security+, and TryHackMe).
 
-### 🔍 Governance, Risk & Compliance (GRC) & Audits
-*Risk mitigation, asset management, and alignment with frameworks like NIST CSF and ISO 27001.*
 
-| Project Name | Core Framework | Source / Certification | Documentation |
-| :--- | :---: | :---: | :---: |
-| Controls and Compliance Checklist | NIST CSF v1.1 | Google Cybersecurity | [📄 View PDF](./Google%20Cybersecurity/Audits/Controls%20and%20compliance%20checklist.pdf)
-
-### 🛡️ Defensive Security & Incident Response
-*Packet analysis, log monitoring, SIEM investigation, and threat hunting.*
-
-| Project Name | Key Tools Used | Source / Certification | Documentation |
-| :--- | :---: | :---: | :---: |
