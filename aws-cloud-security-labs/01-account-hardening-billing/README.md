@@ -17,8 +17,8 @@ Before provisioning cloud infrastructure for hands-on AWS security and architect
 - **Cost Spikes as Security Signals:** Unexpected spend or resource usage can indicate misconfiguration or unauthorized access, linking FinOps hygiene directly to cloud security monitoring.
 
 ## Verification Artifacts
-- `[Add sanitized screenshot of Builder ID MFA / Security page with personal details cropped out]`
-- `[Add sanitized screenshot of AWS Budgets overview showing My Zero-Spend Budget and My Monthly Cost Budget in OK state]`
+- ![AWS Builder ID TOTP MFA Active](./builder-id-mfa.png)
+- ![AWS Budgets Overview Showing Zero-Spend and Monthly Budgets](./aws-budgets-overview.png)
 
 ## Next Steps
 - Proceed to **Lab 02** (`aws-cloud-security-labs/02-...`) to begin building core AWS identity, network, and logging labs aligned with `SAA-C03` and `SCS-C03`.
