@@ -45,7 +45,7 @@ In **Log Management**, I filtered for source IP `37.19.221.229` and checked the 
 ### Step 2: Checked the Attacker's IP Reputation
 I searched `37.19.221.229` in Endpoint Security and found nothing, showing it is an external IP address. I then checked it on **AbuseIPDB**, where it had already been reported multiple times for brute force and hacking activity.
 
-![AbuseIPDB Reputation Check](./AbuseIPDB%20screenshot.jpg)
+![AbuseIPDB Reputation Check](./AbuseIPDB%20screenshot.png)
 
 ### Step 3: Checked Mane's Device
 I searched for **`Mane`** in **Endpoint Security** and confirmed his internal IP address is **`172.16.17.210`**, which does not match the login source IP (`37.19.221.229`).
