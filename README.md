@@ -12,6 +12,9 @@ Hands-on incident triage write-ups and security lab documentation completed alon
 ### SOC Alert Triage
 * **[SOC146 – Phishing Email Suspicion (LetsDefend)](./SOC-Investigations/LetsDefend-SOC146-Phishing-Investigation/README.md)**  
   Investigated a malicious Excel attachment phishing alert (`True Positive`), analyzed proxy raw logs to confirm payload execution via `excel.exe`, extracted C2 URLs/IPs, and quarantined the affected host.
+* **[SOC210 – Possible Brute Force Detected on VPN (LetsDefend)](./SOC-Investigations/LetsDefend-SOC/SOC210-VPN-Brute-Force)**
+  Investigated a high-severity VPN brute force alert (True Positive) targeting `mane@letsdefend.io`. Reviewed firewall logs to track repeated failed logins followed by a successful login from `37.19.221.229`, checked IP reputation on AbuseIPDB, confirmed it did not match Mane's internal IP (`172.16.17.210`), and contained the affected device.
+
 
 ### Endpoint Log Analysis
 * **[Windows Failed Logon Triage](./Endpoint-Log-Analysis/Windows-Failed-Logon-Triage)**
