@@ -13,5 +13,9 @@ Hands-on incident triage write-ups and security lab documentation completed alon
 * **[SOC146 – Phishing Email Suspicion (LetsDefend)](./SOC-Investigations/LetsDefend-SOC146-Phishing-Investigation/README.md)**  
   Investigated a malicious Excel attachment phishing alert (`True Positive`), analyzed proxy raw logs to confirm payload execution via `excel.exe`, extracted C2 URLs/IPs, and quarantined the affected host.
 
-
+### Endpoint Log Analysis
+* **[Windows Failed Logon Triage](./Endpoint-Log-Analysis/Windows-Failed-Logon-Triage)**
+  Used Windows Event Viewer to filter the Security log for Event IDs `4624` (successful logon) and `4625` (failed logon), verified `Logon Type 2` (interactive logon), and confirmed controlled test login activity.
+* **[Windows Scheduled Task Persistence Detection](./Endpoint-Log-Analysis/Windows-Scheduled-Task-Persistence)**
+  Turned on the Task Scheduler log in Event Viewer, created a harmless test task (`\Soc-Lab-Test-1`) to open `notepad.exe`, and verified **Event ID `106` (Task registered)** alongside the task's **Actions** tab to confirm how new scheduled tasks are detected.
 
