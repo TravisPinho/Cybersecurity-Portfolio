@@ -4,7 +4,7 @@
 **Log Source:** Windows 11 Task Scheduler & `Microsoft-Windows-TaskScheduler/Operational` (`Event ID 106`)
 
 ## Analysis
-Enabled the `Microsoft-Windows-TaskScheduler/Operational` log in Event Viewer to track new scheduled tasks, which attackers often use to keep running on a computer. Created a harmless test task (`\Soc-Lab-Test-1`) in Task Scheduler set to open `C:\Windows\System32\notepad.exe` one time. Checking the Operational log immediately showed **Event ID `106` (Task registered)** at `2026-12-17 13:09:20`, confirming the exact moment `\Soc-Lab-Test-1` was created. Matching that log entry with the **Actions** tab in Task Scheduler confirmed it only opens `notepad.exe`. Because the task was created manually for testing and launches a normal Windows app, it was confirmed to be a controlled test and not a real threat.
+I turned on the Task Scheduler log in Event Viewer so I could see when new tasks are created. Attackers sometimes create scheduled tasks so their programs start automatically on a computer. To test this, I created a harmless task (`\Soc-Lab-Test-1`) in Task Scheduler that opens `notepad.exe` one time. In Event Viewer, **Event ID `106` (Task registered)** appeared at `2026-12-17 13:09:20`, showing that the task was created. Checking the **Actions** tab in Task Scheduler confirmed it only opens `C:\Windows\System32\notepad.exe`. Because I created the task myself for testing and it only opens a normal Windows app, it was confirmed to be a controlled test and not a real threat.
 
 ## Screenshots
 
