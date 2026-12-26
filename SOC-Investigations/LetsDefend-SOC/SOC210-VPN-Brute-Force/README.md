@@ -30,7 +30,7 @@ Investigate a high-severity VPN brute force alert (`EventID 162`) on LetsDefend 
 
 ### Step 1: Reviewed the Firewall Logs
 In **Log Management**, I filtered for source IP `37.19.221.229` and checked the login attempts to `vpn-letsdefend.io`:
-* **12:43:33 – 12:46:45:** 4 failed attempts using usernames that did not exist.
+* **12:43:33 – 12:46:09:** 4 failed attempts using usernames that did not exist.
 * **12:47:45 – 12:50:53:** 5 failed attempts using `mane@letsdefend.io` with the wrong password.
 * **12:51:30:** A **successful login** to `vpn-letsdefend.io` using `mane@letsdefend.io`.
 
