@@ -22,3 +22,7 @@ Hands-on incident triage write-ups and security lab documentation completed alon
 * **[Windows Scheduled Task Persistence Detection](./Endpoint-Log-Analysis/Windows-Scheduled-Task-Persistence)**
   Turned on the Task Scheduler log in Event Viewer, created a harmless test task (`\Soc-Lab-Test-1`) to open `notepad.exe`, and verified **Event ID `106` (Task registered)** alongside the task's **Actions** tab to confirm how new scheduled tasks are detected.
 
+
+### Splunk Labs
+* **[Failed Login Detection in Splunk](./Splunk-Labs/Splunk-Failed-Login-Detection)**
+  Ingested Windows `Security` event logs into Splunk Enterprise (`10.9.0.3`), generated failed logon attempts (`EventCode=4625`) using `runas`, built a detection search grouping failures by host (`stats count by host`), and configured a scheduled alert (`*/5 * * * *`) that triggered automatically under **Triggered Alerts**.
