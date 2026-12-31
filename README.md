@@ -30,5 +30,5 @@ Hands-on incident triage write-ups and security lab documentation completed alon
   Created test local Windows accounts (`net user`) to trigger `EventCode=4720`, checked the raw log in Splunk to find the right `Account_Name` field, and set up a scheduled alert (`*/5 * * * *`) that fired automatically under **Triggered Alerts**.
 - **[Privileged Group Addition Detection in Splunk](./Splunk-Labs/Splunk-Admin-Group-Addition-Detection)**
   Added a test account to the local `Administrators` group (`net localgroup`) to trigger `EventCode=4732`, saw how it captures all local group changes, narrowed the time window to isolate the event, and set up a **High** severity scheduled alert (`*/5 * * * *`) verified live under **Triggered Alerts**.
-  - **[Security Log Cleared Detection in Splunk](./Splunk-Labs/Splunk-Security-Log-Cleared-Detection)**
+- **[Security Log Cleared Detection in Splunk](./Splunk-Labs/Splunk-Security-Log-Cleared-Detection)**
   Cleared the Windows `Security` event log (`wevtutil cl Security`) to trigger `EventCode=1102`, built a table in Splunk showing the host and account (`Account_Name`), and set up a **Critical** severity scheduled alert (`*/5 * * * *`) verified live under **Triggered Alerts**.
