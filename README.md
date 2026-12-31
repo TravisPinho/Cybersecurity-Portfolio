@@ -26,3 +26,5 @@ Hands-on incident triage write-ups and security lab documentation completed alon
 ### Splunk Labs
 * **[Failed Login Detection in Splunk](./Splunk-Labs/Splunk-Failed-Login-Detection)**
   Ingested Windows `Security` event logs into Splunk Enterprise (`10.9.0.3`), generated failed logon attempts (`EventCode=4625`) using `runas`, built a detection search grouping failures by host (`stats count by host`), and configured a scheduled alert (`*/5 * * * *`) that triggered automatically under **Triggered Alerts**.
+- **[New Local User Creation Detection in Splunk](./Splunk-Labs/Splunk-New-User-Creation-Detection)**
+  Created test local Windows accounts (`net user`) to trigger `EventCode=4720`, checked the raw log in Splunk to find the right `Account_Name` field, and set up a scheduled alert (`*/5 * * * *`) that fired automatically under **Triggered Alerts**.
