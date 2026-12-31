@@ -24,6 +24,8 @@ Hands-on incident triage write-ups and security lab documentation completed alon
 
 
 ### Splunk Labs
+- **[Privileged Group Addition Detection in Splunk](./Splunk-Labs/Splunk-Admin-Group-Addition-Detection)**
+  Added a test account to the local `Administrators` group (`net localgroup`) to trigger `EventCode=4732`, saw how it captures all local group changes, narrowed the time window to isolate the event, and set up a **High** severity scheduled alert (`*/5 * * * *`) verified live under **Triggered Alerts**.
 * **[Failed Login Detection in Splunk](./Splunk-Labs/Splunk-Failed-Login-Detection)**
   Ingested Windows `Security` event logs into Splunk Enterprise (`10.9.0.3`), generated failed logon attempts (`EventCode=4625`) using `runas`, built a detection search grouping failures by host (`stats count by host`), and configured a scheduled alert (`*/5 * * * *`) that triggered automatically under **Triggered Alerts**.
 - **[New Local User Creation Detection in Splunk](./Splunk-Labs/Splunk-New-User-Creation-Detection)**
