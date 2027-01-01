@@ -17,7 +17,7 @@ In this lab, I used Splunk Enterprise (`10.9.0.3`) on my VirtualBox VM (`SOC-Lab
 ## Steps & Screenshots
 
 ### 1. Trigger the Account Lockout
-I opened **Command Prompt as Administrator** and ran `runas /user:TestLock cmd` with the wrong password repeatedly until Windows locked the account out and returned error `1909`:
+I opened **Command Prompt as Administrator**, Created user account (TestLock) and ran `runas /user:TestLock cmd` with the wrong password repeatedly until Windows locked the account out and returned error `1909`:
 
 ```cmd
 runas /user:TestLock cmd
