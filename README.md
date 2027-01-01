@@ -34,3 +34,4 @@ Hands-on incident triage write-ups and security lab documentation completed alon
   Cleared the Windows `Security` event log (`wevtutil cl Security`) to trigger `EventCode=1102`, built a table in Splunk showing the host and account (`Account_Name`), and set up a **Critical** severity scheduled alert (`*/5 * * * *`) verified live under **Triggered Alerts**.
 - **[Account Lockout Detection in Splunk](./Splunk-Labs/Splunk-Account-Lockout-Detection)**
   Triggered a Windows account lockout (`TestLock`) via failed `runas` attempts to generate `EventCode=4740`, built a table showing `Account_Name` and `Caller_Computer_Name`, and set up a **Medium** severity scheduled alert verified live under **Triggered Alerts**.
+- **[SOC Attack Chain Triage Dashboard](./Splunk-Labs/SOC-Attack-Chain-Triage-Dashboard)** — 3-panel Splunk view for `4625` failed-login spikes, `4740` account lockouts (`SOC-LAB$`, `TestLock`), and `4732` group changes.
