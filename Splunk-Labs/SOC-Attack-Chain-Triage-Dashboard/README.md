@@ -27,4 +27,4 @@ index=main EventCode IN (4720, 4732)
 ```
 
 ## Note on AI help
-Used an AI assistant to help double-check SPL syntax; I ran the lab, built the panels, and captured the screenshots on `SOC-Lab`.
+Used AI help for the SPL syntax while learning; I ran the events and built the dashboard on `SOC-Lab`.
